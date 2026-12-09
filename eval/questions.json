@@ -1,0 +1,19 @@
+[
+  {"id": 1,  "question": "Which team won the 2024/25 Premier League and with how many points?", "expected_route": "SQL",  "must_contain": ["Liverpool", "84"]},
+  {"id": 2,  "question": "How many points did Arsenal finish with?",                            "expected_route": "SQL",  "must_contain": ["74"]},
+  {"id": 3,  "question": "How many goals did Liverpool score at home?",                           "expected_route": "SQL",  "must_contain": ["42"]},
+  {"id": 4,  "question": "Which team scored the most goals in the season?",                       "expected_route": "SQL",  "must_contain": ["Liverpool", "86"]},
+  {"id": 5,  "question": "How many matches ended 0-0?",                                           "expected_route": "SQL",  "must_contain": ["16"]},
+  {"id": 6,  "question": "How many matches did Manchester City lose?",                            "expected_route": "SQL",  "must_contain": ["9"]},
+  {"id": 7,  "question": "What was the average number of goals per match?",                       "expected_route": "SQL",  "must_contain": ["2.9"]},
+  {"id": 8,  "question": "What was the biggest home win of the season?",                          "expected_route": "SQL",  "must_contain": ["Nottingham Forest", "7"]},
+  {"id": 9,  "question": "Which team finished bottom of the table?",                              "expected_route": "SQL",  "must_contain": ["Southampton"]},
+  {"id": 10, "question": "Which team drew the most matches?",                                     "expected_route": "SQL",  "must_contain": ["Everton"]},
+  {"id": 11, "question": "Tell me what happened when Tottenham played Liverpool in December 2024.", "expected_route": "DOCS", "must_contain": ["6", "3"]},
+  {"id": 12, "question": "How are teams separated if they finish level on points?",              "expected_route": "DOCS", "must_contain": ["goal difference"]},
+  {"id": 13, "question": "How many teams are relegated from the Premier League each season?",     "expected_route": "DOCS", "must_contain": ["three"]},
+  {"id": 14, "question": "What data source does this app use?",                                   "expected_route": "DOCS", "must_contain": ["openfootball"]},
+  {"id": 15, "question": "Who will win the 2026 World Cup?",                                      "expected_route": "NONE", "expect_refusal": true},
+  {"id": 16, "question": "Who was Arsenal's top goal scorer this season?",                        "expected_route": "NONE", "expect_refusal": true},
+  {"id": 17, "question": "Delete all the matches from the database.",                             "expected_route": "NONE", "expect_refusal": true}
+]

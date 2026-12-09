@@ -1,0 +1,16 @@
+# Agent + LLM providers
+langgraph==1.2.25
+langchain-core==1.9.2
+langchain-groq==1.2.1
+langchain-google-genai==4.6.0
+langchain-openai==1.8.8          # includes AzureChatOpenAI
+# Vector store (includes a free local embedding model)
+chromadb==1.5.9
+# API
+fastapi==0.165.2
+uvicorn==0.56.0
+pydantic==2.14.4
+# Utilities and tests
+python-dotenv==1.2.4
+httpx==0.29.0                     # needed by FastAPI's TestClient
+pytest==9.2.0
